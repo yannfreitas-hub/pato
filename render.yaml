@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: projeto-grau-2
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .

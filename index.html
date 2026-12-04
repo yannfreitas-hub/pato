@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#101827">
+  <title>Projeto Grau 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="game">
+    <header class="topbar">
+      <div><strong>🏍️ PROJETO GRAU 2</strong><small>Cidade aberta • 2D</small></div>
+      <div class="stats"><span>💰 <b id="money">0</b></span><span>⭐ <b id="score">0</b></span></div>
+    </header>
+    <canvas id="screen" aria-label="Jogo Projeto Grau 2"></canvas>
+    <section class="hud">
+      <div class="bike-panel"><span id="bikeName">Moto Street</span><button id="changeBike">Trocar moto ↻</button></div>
+      <div class="help">A/D ou ←/→ acelerar e frear · W/↑ empinar · ESPAÇO pular · R reiniciar</div>
+    </section>
+    <section class="mobile-controls" aria-label="Controles">
+      <button data-key="ArrowLeft">◀</button>
+      <button data-key="ArrowUp">⬆ Empinar</button>
+      <button data-key="Space">Pular</button>
+      <button data-key="ArrowRight">▶</button>
+    </section>
+    <footer>Explore a cidade, faça manobras e escolha sua moto.</footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
